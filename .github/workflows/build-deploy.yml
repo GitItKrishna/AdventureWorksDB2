@@ -1,4 +1,4 @@
-name: Build and Deploy SQL Database Project
+name: Build and Deploy SQL Database Project 2
 
 on:
   push:
