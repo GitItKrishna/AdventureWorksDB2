@@ -1,4 +1,4 @@
-name: Build and Deploy SQL Database Project 4
+name: Build and Deploy SQL Database Project 5
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Say hello
         run: echo "hello kk"
-        
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
